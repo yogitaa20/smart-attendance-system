@@ -1,0 +1,104 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(rgba(10, 7, 27, 0.7), rgba(48, 37, 71, 0.7)),
+    url("../assets/images/box.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.login-box {
+  width: 340px;
+  padding: 35px;
+  border-radius: 16px;
+
+  background: rgba(30, 41, 59, 0.8);
+  backdrop-filter: blur(15px);
+
+  text-align: center;
+  color: white;
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 0 15px rgba(79, 172, 254, 0.2);
+  transition: 0.3s;
+}
+
+.login-box:hover {
+  transform: translateY(-10px) scale(1.02);
+}
+
+.login-box h2 {
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 12px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 12px;
+
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.1);
+
+  background: rgba(255,255,255,0.05);
+  color: white;
+
+  outline: none;
+  transition: 0.3s;
+}
+
+.login-box input:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 8px #38bdf8;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 12px;
+
+  border: none;
+  border-radius: 25px;
+
+  background: linear-gradient(90deg, #38bdf8, #0ea5e9);
+  color: white;
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-box button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #38bdf8;
+}
+
+.register-link {
+  margin-top: 15px;
+  color: #38bdf8;
+  cursor: pointer;
+}
+
+/* additions */
+.login-box button:disabled { opacity: 0.6; cursor: not-allowed; transform: none; box-shadow: none; }
+.login-box form { display: grid; gap: 12px; }
+.login-error {
+  background: rgba(239, 68, 68, 0.18);
+  border: 1px solid rgba(239, 68, 68, 0.5);
+  color: #fecaca;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 12px;
+  text-align: left;
+}
+.login-back { display: inline-block; margin-top: 16px; color: #38bdf8; font-size: 14px; text-decoration: none; }
